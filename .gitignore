@@ -13,3 +13,7 @@ desktop.ini
 .build_tmp.jpg
 dist/
 node_modules/
+
+# Documentação interna de projeto (não é conteúdo do site)
+CLAUDE.md
+docs/
