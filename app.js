@@ -136,7 +136,10 @@ function renderStep() {
 
   el.title.textContent = step.title;
   setProgress(currentStep);
-  el.back.style.visibility = currentStep === 0 ? "hidden" : "visible";
+  // Ao editar a partir do resumo, o Voltar é sempre um caminho de saída,
+  // mesmo no primeiro passo — esconder aí prendia o utilizador sem saída.
+  el.back.style.visibility =
+    currentStep === 0 && !editingFromSummary ? "hidden" : "visible";
   el.next.textContent = editingFromSummary
     ? "Voltar ao resumo"
     : currentStep === STEPS.length - 1
@@ -455,6 +458,7 @@ function focusFirstControl() {
   const alvo =
     el.content.querySelector("input:not([type=hidden]):not(:disabled)") ||
     el.content.querySelector("textarea") ||
+    el.content.querySelector(".resumo-editar") ||
     el.next;
   if (alvo && typeof alvo.focus === "function") {
     alvo.focus({ preventScroll: true });

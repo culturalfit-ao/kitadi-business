@@ -74,8 +74,10 @@ Nada destes dados foi inventado.
 6. Tipo de cliente — Particular, Empresa
 7. Aceitação de termos e consentimento de contacto (obrigatório)
 
-Depois: **resumo** com todos os valores e o aviso de que a avaliação depende de verificação
-do artigo. O link `wa.me` só é aberto por clique explícito no botão final.
+Depois: **resumo editável**. Cada linha do resumo é um botão — tocar em «Nome» salta
+directamente para esse passo, e «Voltar ao resumo» regressa com o valor actualizado.
+Não é preciso voltar passo a passo. O link `wa.me` só é aberto por clique explícito no
+botão final.
 
 ### O que o site deliberadamente NÃO faz
 
@@ -92,6 +94,8 @@ do artigo. O link `wa.me` só é aberto por clique explícito no botão final.
 - `lang="pt-AO"`, meta viewport com `viewport-fit=cover`.
 - Skip link, foco visível (`:focus-visible` com contorno azul de apoio), `aria-live` nos erros.
 - Foco movido para o primeiro controlo em cada mudança de passo.
+- Resumo com linhas focáveis: o foco cai na primeira linha editável ao abrir o resumo,
+  e cada botão «Editar» tem `aria-label` com o rótulo e o valor actual.
 - `Enter` dentro do formulário avança em vez de submeter a página.
 - Sem scroll horizontal verificado a 320, 390, 768, 1000 e 1440 px.
 - `prefers-reduced-motion` respeitado.
@@ -109,6 +113,11 @@ Suites automatizadas em headless Chrome (ficheiros em `/tmp`, não fazem parte d
 - **13 asserções** de integração WhatsApp com número configurado: link `wa.me` correcto,
   abertura só após clique, mensagem com todos os campos, sem quilates nem preços.
 - **15 asserções** de teclado e foco.
+- **36 asserções** do resumo editável: saltar de cada linha para o passo correspondente,
+  regressar com «Voltar ao resumo», «Voltar» cancelar sem guardar, validação ainda activa
+  ao editar, mensagem WhatsApp reflectir os valores editados, reabertura limpa.
+- **10 asserções** de fluxo em viewport real via CDP (320, 390, 768, 1440 px): zero scroll
+  horizontal, alvos de toque ≥ 52 px, link `wa.me` correcto, sem quilates nem preços.
 - Capturas a 320 / 390 / 768 / 1000 / 1440 px e verificação cruzada em Firefox.
 
 Três bugs do scaffold original foram corrigidos: resumo preso ao reabrir o questionário,
