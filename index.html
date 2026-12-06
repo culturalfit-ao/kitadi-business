@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="pt-AO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101010">
+<title>KITADI BUSINESS | Compramos todo tipo de ouro em Luanda</title>
+<meta name="description" content="A KITADI BUSINESS compra todo tipo de ouro: barras, anéis, correntes, moedas e brincos. Inicie o seu pedido de avaliação em Luanda, de forma discreta e segura.">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_AO">
+<meta property="og:site_name" content="KITADI BUSINESS">
+<meta property="og:title" content="KITADI BUSINESS | Compramos todo tipo de ouro">
+<meta property="og:description" content="O ouro é ouro mesmo quando está coberto de poeira. Compramos barras, anéis, correntes, moedas e brincos em Luanda.">
+<meta property="og:image" content="assets/ouro-hero.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23101010'/%3E%3Cpath d='M32 14 L44 32 L32 50 L20 32 Z' fill='none' stroke='%23C8A45D' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Marcellus&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Saltar para o conteúdo</a>
+
+<header class="site-header">
+  <a class="brand" href="#top" aria-label="KITADI BUSINESS — início">
+    <span class="brand-mark" aria-hidden="true"></span>
+    <span class="brand-name">KITADI <b>BUSINESS</b></span>
+  </a>
+  <p class="header-note">LUANDA · ANGOLA</p>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="hero-text">
+      <p class="eyebrow">Discrição · Confiança · Segurança</p>
+      <h1>O ouro é ouro mesmo quando está <span class="destaque">coberto de poeira.</span></h1>
+      <p class="hero-copy">Compramos todo tipo de ouro. Inicie o seu pedido de avaliação de forma simples, discreta e segura.</p>
+      <button class="btn btn-primary" id="start-button" type="button">
+        Quero vender o meu ouro
+        <span class="btn-arrow" aria-hidden="true">→</span>
+      </button>
+      <p class="microcopy">Barras · Anéis · Correntes · Moedas · Brincos</p>
+    </div>
+
+    <figure class="hero-figura">
+      <picture>
+        <source media="(max-width: 700px)" srcset="assets/ouro-hero-retrato.jpg">
+        <img src="assets/ouro-hero.jpg" width="1023" height="600"
+             alt="Artigos de ouro sobre poeira: barras, anéis e correntes." fetchpriority="high">
+      </picture>
+      <figcaption>Compramos todo tipo de ouro — a preço justo e acessível.</figcaption>
+    </figure>
+  </section>
+
+  <section class="principios" aria-label="Princípios da KITADI BUSINESS">
+    <p>Discrição</p><span aria-hidden="true">◆</span>
+    <p>Confiança</p><span aria-hidden="true">◆</span>
+    <p>Segurança</p>
+  </section>
+
+  <section class="categorias wrap" aria-labelledby="cat-title">
+    <h2 id="cat-title">Que artigo pretende vender?</h2>
+    <p class="categorias-intro">Se o seu artigo não estiver nesta lista, escolha “Outro” no questionário — compramos todo tipo de ouro.</p>
+
+    <ul class="cat-list">
+      <li><span class="cat-ico" aria-hidden="true">▬</span>Barras</li>
+      <li><span class="cat-ico" aria-hidden="true">◎</span>Anéis</li>
+      <li><span class="cat-ico" aria-hidden="true">∿</span>Correntes</li>
+      <li><span class="cat-ico" aria-hidden="true">◉</span>Moedas</li>
+      <li><span class="cat-ico" aria-hidden="true">♢</span>Brincos</li>
+    </ul>
+
+    <button class="btn btn-ghost" id="start-button-secondary" type="button">Iniciar solicitação</button>
+  </section>
+
+  <!-- QUESTIONÁRIO -->
+  <section class="wizard wrap" id="wizard" hidden aria-labelledby="step-title">
+    <div class="wizard-top">
+      <div>
+        <p class="eyebrow">Solicitação de avaliação</p>
+        <h2 id="step-title">Vamos começar.</h2>
+      </div>
+      <button class="btn-close" id="close-wizard" type="button">Fechar</button>
+    </div>
+
+    <div class="progresso" role="group" aria-label="Progresso do questionário">
+      <div class="progresso-meta">
+        <span id="step-count">Passo 1 de 7</span>
+        <span id="progress-percent">14%</span>
+      </div>
+      <div class="progresso-trilho">
+        <div class="progresso-barra" id="progress-fill"></div>
+      </div>
+    </div>
+
+    <form id="lead-form" novalidate autocomplete="on">
+      <div id="step-content" class="step-content"></div>
+      <p class="form-error" id="form-error" role="alert" aria-live="assertive"></p>
+
+      <div class="wizard-actions">
+        <button class="btn btn-back" id="back-button" type="button">Voltar</button>
+        <button class="btn btn-primary btn-next" id="next-button" type="button">Continuar</button>
+      </div>
+
+      <p class="nota-legal">A informação fornecida é preliminar. A avaliação e qualquer proposta dependem da verificação do artigo e confirmação pela KITADI BUSINESS.</p>
+    </form>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-brand">
+    <span class="brand-mark" aria-hidden="true"></span>
+    <span>KITADI <b>BUSINESS</b></span>
+  </div>
+  <p class="footer-line">Compramos todo tipo de ouro.</p>
+  <p class="footer-values">Discrição · Confiança · Segurança</p>
+
+  <address class="footer-contacto">
+    <a href="https://wa.me/244923690461" target="_blank" rel="noopener noreferrer">WhatsApp 923 690 461</a>
+    <a href="tel:+244940979348">940 979 348</a>
+    <a href="https://www.instagram.com/kitadi_business" target="_blank" rel="noopener noreferrer">@kitadi_business</a>
+  </address>
+
+  <p class="footer-local">
+    Condomínio da Polícia<br>Luanda · Angola
+  </p>
+
+  <nav class="footer-legal" aria-label="Informação legal">
+    <a href="termos.html">Termos e condições</a>
+    <a href="privacidade.html">Privacidade</a>
+  </nav>
+
+  <small>© <span id="year">2026</span> KITADI BUSINESS. Todos os direitos reservados.</small>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
